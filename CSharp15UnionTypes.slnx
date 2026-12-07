@@ -1,0 +1,14 @@
+<Solution>
+  <Folder Name="/examples/">
+    <Project Path="examples/ExhaustiveMatching/ExhaustiveMatching.csproj" />
+    <Project Path="examples/MissingCaseDiagnostic/MissingCaseDiagnostic.csproj" />
+    <Project Path="examples/QuickStart/QuickStart.csproj" />
+  </Folder>
+  <Folder Name="/src/">
+    <Project Path="src/OrderManagement.Api/OrderManagement.Api.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/OrderManagement.IntegrationTests/OrderManagement.IntegrationTests.csproj" />
+    <Project Path="tests/OrderManagement.UnitTests/OrderManagement.UnitTests.csproj" />
+  </Folder>
+</Solution>
